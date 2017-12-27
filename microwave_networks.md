@@ -73,6 +73,6 @@ Here, our network is a tee-pad, with resistors (from left to right) of 14Î©, 82Î
 This should come out with S12 and S21 as approximately -5 dB, and S11 and S22 as well matched.
 
 # TODO:
--ABCD network
--S network
+-ABCD network  
+-S network  
 -Cascaded network
