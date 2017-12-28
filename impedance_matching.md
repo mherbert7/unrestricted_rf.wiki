@@ -21,6 +21,7 @@ The solver will return a tuple containing four values, the chosen L-section matc
 `seri-ind-para-cap` - an inductor in series with the load and a capacitor in parallel with the line.  
 `seri-cap-para-ind` - a capacitor in series with the load and an inductor in parallel with the line.  
 ## Single stub matching
+### Shunt stub
 Match a 60-80j load to a 50 ohm line using a single shunt stub at 2 GHz.   
 Input  
 `im.match_single_shunt_stub(50, 60-80j, 2e9)`  
@@ -30,6 +31,12 @@ A dictionary of open-circuit ('oc') and short-circuit ('sc') solutions. Each sol
 To compare the different solutions for bandwidth, you can plot the reflection coefficient magnitude over frequency using:  
 `im.match_single_shunt_stub(50, 60-80j, 2e9, plot=True)`  
 The data is identified based on whether the stub was open-circuit ('oc') or short-circuit ('sc') and the distance from the load that the stub is placed.  
+### Series stub
+Match a 100+80j load to a 50 ohm line using a single series stub at 2 GHz.  
+Input  
+`im.match_single_series_stub(50, 100+80j, 2e9, plot=True)`  
+Output  
+`{'oc': [(0.46337321760116423, 0.10236866985856283), (0.11974380977679012, 0.39763133014143714)], 'sc': [(0.46337321760116423, 0.35236866985856286), (0.11974380977679012, 0.1476313301414372)]}`  
 # To do
 Single stub series matching  
 Double stub  
