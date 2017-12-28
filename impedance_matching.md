@@ -26,7 +26,9 @@ Input
 `im.match_single_shunt_stub(50, 60-80j, 2e9)`  
 Output  
 `{'oc': [(0.11042321863830025, 0.34497462163589149), (0.2594445306228258, 0.15502537836410854)], 'sc': [(0.11042321863830025, 0.094974621635891501), (0.2594445306228258, 0.40502537836410857)]}`  
-A dictionary of open-circuit ('oc') and short-circuit ('sc') solutions. Each solution is a (distance-from-load, stub-length) pair of wavelength multipliers! For example, from the above output we could use a short circuit shunt stub that is 0.11\*wavelength from the load with a length of 0.095\*wavelength.
+A dictionary of open-circuit ('oc') and short-circuit ('sc') solutions. Each solution is a (distance-from-load, stub-length) pair of wavelength multipliers! For example, from the above output we could use a short circuit shunt stub that is 0.11\*wavelength from the load with a length of 0.095\*wavelength.  
+To compare the different solutions for bandwidth, you can plot the reflection coefficient magnitude over frequency using  
+`im.match_single_shunt_stub(50, 60-80j, 2e9, plot=True)`
 # To do
 Single stub series matching  
 Double stub  
