@@ -13,4 +13,9 @@ Output
 `('para-ind-seri-cap', 4.6138691504988547e-08, 2.5989893374455867e-12, 280000000.0)`  
 The solver suggests using an inductor in parallel with the load with value 46.1 nH, followed by a capacitor in series to the line with a value of 2.6 pF. This achieves a bandwidth of 280 MHz (reflection coefficient magnitude below 0.2). To see a plot of this solution, use:  
 `im.match_lumped(100, 200-100j, 500e6, plot=True)`  
-Which will produce the following figure  
+### Possible outputs
+The solver will return a tuple containing four values, the chosen L-section matching option, the value of the first component, the value of the second component, and the bandwidth. The four possible options are:  
+`para-cap-seri-ind` - a capacitor in parallel with the load and an inductor in series with this to the line.  
+`para-ind-seri-cap` - an inductor in parallel with the load an a capacitor in series with the line.  
+`seri-ind-para-cap` - an inductor in series with the load and a capacitor in parallel with the line.  
+`seri-cap-para-ind` - a capacitor in series with the load and an inductor in parallel with the line.  
