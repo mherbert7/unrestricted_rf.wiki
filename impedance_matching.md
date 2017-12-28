@@ -20,7 +20,7 @@ The solver will return a tuple containing four values, the chosen L-section matc
 `para-ind-seri-cap` - an inductor in parallel with the load an a capacitor in series with the line.  
 `seri-ind-para-cap` - an inductor in series with the load and a capacitor in parallel with the line.  
 `seri-cap-para-ind` - a capacitor in series with the load and an inductor in parallel with the line.  
-### Single stub matching
+## Single stub matching
 Match a 60-80j load to a 50 ohm line using a single shunt stub at 2 GHz.   
 Input  
 `im.match_single_shunt_stub(50, 60-80j, 2e9)`  
