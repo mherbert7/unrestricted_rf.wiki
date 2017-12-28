@@ -38,7 +38,7 @@ Input
 Output  
 `{'oc': [(0.46337321760116423, 0.10236866985856283), (0.11974380977679012, 0.39763133014143714)], 'sc': [(0.46337321760116423, 0.35236866985856286), (0.11974380977679012, 0.1476313301414372)]}`  
 # To do
-Single stub series matching  
+Single stub series matching (needs committing, otherwise done)  
 Double stub  
 Quarter wave  
 Binomial matching  
