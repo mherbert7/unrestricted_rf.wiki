@@ -20,3 +20,7 @@ The solver will return a tuple containing four values, the chosen L-section matc
 `para-ind-seri-cap` - an inductor in parallel with the load an a capacitor in series with the line.  
 `seri-ind-para-cap` - an inductor in series with the load and a capacitor in parallel with the line.  
 `seri-cap-para-ind` - a capacitor in series with the load and an inductor in parallel with the line.  
+# To do
+Binomial matching  
+Chebyshev matching  
+Plot of reflection coefficient upload?  
