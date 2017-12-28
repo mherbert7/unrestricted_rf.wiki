@@ -7,7 +7,7 @@ This package performs matching calculations between a transmission line and a lo
 The function `match_lumped` is used to perform an L-section match between a line and a load. It compares two solutions and returns the one with the better bandwidth (below a reflection magnitude of 0.2). 
 ### Example 1
 Matching a load of 200-100j to a line with impedance 100 at a frequency of 500 MHz.
-Input 
+Input
 `im.match_lumped(100, 200-100j, 500e6)`
 Output
 `('para-ind-seri-cap', 4.6138691504988547e-08, 2.5989893374455867e-12, 280000000.0)`
