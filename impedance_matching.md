@@ -20,6 +20,13 @@ The solver will return a tuple containing four values, the chosen L-section matc
 `para-ind-seri-cap` - an inductor in parallel with the load an a capacitor in series with the line.  
 `seri-ind-para-cap` - an inductor in series with the load and a capacitor in parallel with the line.  
 `seri-cap-para-ind` - a capacitor in series with the load and an inductor in parallel with the line.  
+### Single stub matching
+Match a 60-80j load to a 50 ohm line using a single shunt stub at 2 GHz.   
+Input  
+`im.match_single_shunt_stub(50, 60-80j, 2e9)`  
+Output  
+`{'oc': [(0.016563482795745037, 0.051746193245383723), (0.038916679593423868, 0.023253806754616281)], 'sc': [(0.016563482795745037, 0.014246193245383725), (0.038916679593423868, 0.06075380675461628)]}`  
+A dictionary of open-circuit ('oc') and short-circuit ('sc') solutions. Each solution is a (distance-from-load, stub-length) pair. For example, from the above output we could use a shunt stub 0.0165 metres from the load of length 0.0517 metres to match the load. 
 # To do
 Binomial matching  
 Chebyshev matching  
