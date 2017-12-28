@@ -23,4 +23,7 @@ The solver will return a tuple containing four values, the chosen L-section matc
 # To do
 Binomial matching  
 Chebyshev matching  
+Single stub matching  
+Double stub matching  
+Quarter-wave matching  
 Plot of reflection coefficient upload?  
