@@ -17,7 +17,7 @@ The solver suggests using an inductor in parallel with the load with value 46.1 
 ### Possible outputs
 The solver will return a tuple containing four values, the chosen L-section matching option, the value of the first component, the value of the second component, and the bandwidth. The four possible options are:  
 `para-cap-seri-ind` - a capacitor in parallel with the load and an inductor in series with the line.  
-`para-ind-seri-cap` - an inductor in parallel with the load an a capacitor in series with the line.  
+`para-ind-seri-cap` - an inductor in parallel with the load and a capacitor in series with the line.  
 `seri-ind-para-cap` - an inductor in series with the load and a capacitor in parallel with the line.  
 `seri-cap-para-ind` - a capacitor in series with the load and an inductor in parallel with the line.  
 ## Single stub matching
