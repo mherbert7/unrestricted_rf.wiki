@@ -37,6 +37,14 @@ Input
 `im.match_single_series_stub(50, 100+80j, 2e9, plot=True)`  
 Output  
 `{'oc': [(0.46337321760116423, 0.10236866985856283), (0.11974380977679012, 0.39763133014143714)], 'sc': [(0.46337321760116423, 0.35236866985856286), (0.11974380977679012, 0.1476313301414372)]}`  
+## Double stub matching  
+Double stub matching is generally used with variable length stubs. The distance between the first stub and the load and the separation between the stubs is fixed. To match a 60-80j load to a 50 ohm line at 2 GHz with double stubs, with the separation between the stubs being 1/8 of a wavelength, use:  
+Input  
+`im.match_double_stub(50, 60-80j, 2e9, 0, 0.125, plot=True)`  
+The fourth argument (the distance from the first stub to the load) is 0 as the 60-80j load has already been adjusted by the user so it is adjacent to the first stub.  
+Output  
+`{'oc': [(0.14647387907322201, 0.20422478683966136), (0.48191188546880948, 0.3497753099052725)], 'sc': [(0.39647387907322201, 0.45422478683966133), (0.23191188546880945, 0.099775309905272516)]}`  
+The function returns a dictionary of open-circuit and short-circuit solutions. Each tuple is a pair containing the length of the first stub (closest to the load) as its first entry and the length of the second stub as its second entry.  
 # To do
 Single stub series matching (needs committing, otherwise done)  
 Double stub  
