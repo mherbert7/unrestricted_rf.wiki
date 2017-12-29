@@ -44,10 +44,8 @@ Input
 The fourth argument (the distance from the first stub to the load) is 0 as the 60-80j load has already been adjusted by the user so it is adjacent to the first stub.  
 Output  
 `{'oc': [(0.14647387907322201, 0.20422478683966136), (0.48191188546880948, 0.3497753099052725)], 'sc': [(0.39647387907322201, 0.45422478683966133), (0.23191188546880945, 0.099775309905272516)]}`  
-The function returns a dictionary of open-circuit and short-circuit solutions. Each tuple is a pair containing the length of the first stub (closest to the load) as its first entry and the length of the second stub as its second entry.  
+The function returns a dictionary of open-circuit and short-circuit solutions. Each tuple is a pair containing the length of the first stub (closest to the load) as its first entry and the length of the second stub as its second entry. All lengths are in wavelengths. Use the `plot=True` option to compare the bandwidths of the options.  
 # To do
-Single stub series matching (needs committing, otherwise done)  
-Double stub  
 Quarter wave  
 Binomial matching  
 Chebyshev matching  
