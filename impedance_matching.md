@@ -45,6 +45,27 @@ The fourth argument (the distance from the first stub to the load) is 0 as the 6
 Output  
 `{'oc': [(0.14647387907322201, 0.20422478683966136), (0.48191188546880948, 0.3497753099052725)], 'sc': [(0.39647387907322201, 0.45422478683966133), (0.23191188546880945, 0.099775309905272516)]}`  
 The function returns a dictionary of open-circuit and short-circuit solutions. Each tuple is a pair containing the length of the first stub (closest to the load) as its first entry and the length of the second stub as its second entry. All lengths are in wavelengths. Use the `plot=True` option to compare the bandwidths of the options.  
+## Quarter wave transformer  
+To calculate the required impedance of a quarter-wave transform that matches a 10 ohm load to a 50 ohm line, use:  
+Input  
+`im.match_quarter_wave(50,10,0.2)`  
+Output  
+`(22.360679774997898, 0.29315921943786627)`  
+0.2 is the maximum acceptable reflection coefficient. The function returns a tuple containing the impedance of the quarter wave transformer (22.36 ohms) and the fractional bandwidth where a reflection coefficient of 0.2 is met (29%).  
+## Binomial transformer  
+To match a 100 ohm line to a 50 ohm load using a three section binomial transformer, use the code shown below. Specifying the maximum reflection coefficient (fourth argument of the function) is not necessary, it is only used for calculating the fractional bandwidth within which the coefficient is met.  
+Input  
+`im.match_binomial(100, 50, 3, 0.05)`  
+Output  
+`(array([ 92.00444146,  71.65313106,  55.80351458]), 0.71322918447902062)`  
+The function returns the impedances of the quarter-wave transformers required for the match and the fractional bandwidth within which the reflection coefficient is met.  
+## Chebyshev transformer  
+Note: at the moment the library can calculate at maximum a six section Chebyshev match. To match a 100 ohm load to a 50 ohm line with a maximum reflection coefficient of 0.05 using a four section Chebyshev transformer, use:  
+Input  
+`im.match_chebyshev(50, 100, 4, 0.05)`  
+Output  
+`(array([ 50., 55.91765114, 64.8558353, 77.09406528, 89.41720366, 100.]), 1.2189323916744357)`  
+The function returns the impedances of the quarter wave sections required to meet this criteria and the fractional bandwidth over which the reflection coefficient is met.  
 # To do
 Quarter wave  
 Binomial matching  
