@@ -67,7 +67,5 @@ Output
 `(array([ 50., 55.91765114, 64.8558353, 77.09406528, 89.41720366, 100.]), 1.2189323916744357)`  
 The function returns the impedances of the quarter wave sections required to meet this criteria and the fractional bandwidth over which the reflection coefficient is met.  
 # To do
-Quarter wave  
-Binomial matching  
-Chebyshev matching  
-Plot of reflection coefficient upload?  
+Show plots of the reflection coefficients (as produced by the stub matching code)?  
+Increase the maximum number of Chebyshev sections.  
