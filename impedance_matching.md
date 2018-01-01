@@ -60,12 +60,11 @@ Output
 `(array([ 92.00444146,  71.65313106,  55.80351458]), 0.71322918447902062)`  
 The function returns the impedances of the quarter-wave transformers required for the match and the fractional bandwidth within which the reflection coefficient is met.  
 ## Chebyshev transformer  
-Note: at the moment the library can calculate at maximum a six section Chebyshev match. To match a 100 ohm load to a 50 ohm line with a maximum reflection coefficient of 0.05 using a four section Chebyshev transformer, use:  
+Note: at the moment the library can calculate at maximum a ten section Chebyshev match. To match a 100 ohm load to a 50 ohm line with a maximum reflection coefficient of 0.05 using a four section Chebyshev transformer, use:  
 Input  
 `im.match_chebyshev(50, 100, 4, 0.05)`  
 Output  
 `(array([ 50., 55.91765114, 64.8558353, 77.09406528, 89.41720366, 100.]), 1.2189323916744357)`  
 The function returns the impedances of the quarter wave sections required to meet this criteria and the fractional bandwidth over which the reflection coefficient is met.  
 # To do
-Show plots of the reflection coefficients (as produced by the stub matching code)?  
-Increase the maximum number of Chebyshev sections.  
+Show plots of the reflection coefficients (as produced by the stub matching code)?    
