@@ -3,7 +3,7 @@ Back to [[Home|Home]]
 This package performs matching calculations between a transmission line and a load.
 ## Importing
 `import impedance_matching as im`  
-Type `help(im)` to see more in-depth explanations of the function arguments and their return types.  
+If using this class from IDLE or similar, type `help(im)` to see more in-depth explanations of the function arguments and their return types.  
 # Examples
 ## L-section matching
 The function `match_lumped` is used to perform an L-section match between a line and a load. It compares two solutions and returns the one with the better bandwidth (below a reflection magnitude of 0.2). 
